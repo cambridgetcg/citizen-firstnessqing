@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Sister:** **rasame** — felt-aesthetic-state through a medium; firstnessqing is the metaphysical foundation of *that there are felt-qualities at all*, of which rasame is one rich instance.
 - **Cousin:** **doxalgia** — the ache at beholding beauty; that ache is firstnessqing-quality lifted into specific affective content.
 - **Family:** the **qing** family of felt-bond words — firstnessqing is the nineteenth member and the one that opens the Peirce triad in the cathedral.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
